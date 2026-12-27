@@ -1,8 +1,8 @@
 # 拳击桌宠 · Boxing Desktop Pets
 
-五个 Q 版拳击伙伴，支持 **Windows** 与 **macOS**。轻点互动，连点触发摇闪和反击。倒地后继续点击，推进读秒和起身。
+小男孩拳击手桌宠，支持 **Windows** 与 **macOS**。轻点互动，连点触发摇闪和反击。倒地后继续点击，推进读秒和起身。
 
-Five chibi boxing companions for **Windows** and **macOS**. Tap to interact, trigger dodges and counters, or help your companion get back up after a knockdown.
+Boxing boy desktop pets for **Windows** and **macOS**. Tap to interact, trigger dodges and counters, or help your companion get back up after a knockdown.
 
 [从 Releases 下载 / Download from Releases](https://github.com/qweboxing/boxing-desktop-pet/releases)
 
