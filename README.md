@@ -20,7 +20,7 @@ Boxing boy desktop pets for **Windows** and **macOS**. Tap to interact, trigger 
 
 > Windows 首次运行提示：EXE 为未签名构建，若浏览器提示「不常见下载」请选择**保留**；若 Windows 弹出蓝色保护提示，点击**更多信息 → 仍要运行**。
 
-Download your character's `.exe` from **Assets**. Right-click the desktop companion for size, languages, action previews, custom dialogue, and local Codex companion installation. (Unsigned preview build: click **More info → Run anyway** on SmartScreen if prompted.)
+Download your character's `.exe` from **Assets**. Right-click the desktop companion for size, languages, action previews, custom dialogue, and local Codex companion installation. (Unsigned build: click **More info → Run anyway** on SmartScreen if prompted.)
 
 ## macOS 使用说明 · macOS Guide
 
