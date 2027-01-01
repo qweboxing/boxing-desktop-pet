@@ -1,8 +1,8 @@
 # 拳击桌宠 · Boxing Desktop Pets
 
-小男孩拳击手桌宠，支持 **Windows** 与 **macOS**。轻点互动，连点触发摇闪和反击。倒地后继续点击，推进读秒和起身。
+小男孩拳击手桌宠（已上线 **10 位角色**），支持 **Windows** 与 **macOS**。轻点互动，连点触发摇闪和反击。倒地后继续点击，推进读秒和起身。
 
-Boxing boy desktop pets for **Windows** and **macOS**. Tap to interact, trigger dodges and counters, or help your companion get back up after a knockdown.
+Ten boxing boy desktop pets for **Windows** and **macOS**. Tap to interact, trigger dodges and counters, or help your companion get back up after a knockdown.
 
 点击下方角色对应的系统链接即可**直接下载**，或前往 [Releases 页面](https://github.com/qweboxing/boxing-desktop-pet/releases) 查看全部附件与校验值。
 
@@ -15,6 +15,11 @@ Click any link in the table below for **direct download**, or visit [Releases](h
 | **空 · Aether**<br>`V0.1.4` | <img src="aether.gif" alt="Aether" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/AetherPet-V0.1.4-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/AetherPet-V0.1.4-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/AetherPet-V0.1.4-macOS-x64.zip) |
 | **枫原万叶 · Kazuha**<br>`V0.2.4` | <img src="kazuha.gif" alt="Kazuha" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/KazuhaPet-V0.2.4-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/KazuhaPet-V0.2.4-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/KazuhaPet-V0.2.4-macOS-x64.zip) |
 | **鹿野院平藏 · Heizou**<br>`V0.1.0` | <img src="heizou.gif" alt="Heizou" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/HeizouPet-V0.1.0-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/HeizouPet-V0.1.0-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/HeizouPet-V0.1.0-macOS-x64.zip) |
+| **班尼特 · Bennett** 🆕<br>`V0.1.1` | <img src="bennett.gif" alt="Bennett" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/BennettPet-V0.1.1-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/BennettPet-V0.1.1-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/BennettPet-V0.1.1-macOS-x64.zip) |
+| **杜林 · Durin** 🆕<br>`V0.1.1` | <img src="durin.gif" alt="Durin" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/DurinPet-V0.1.1-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/DurinPet-V0.1.1-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/DurinPet-V0.1.1-macOS-x64.zip) |
+| **嘉明 · Gaming** 🆕<br>`V0.1.1` | <img src="gaming.gif" alt="Gaming" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/GamingPet-V0.1.1-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/GamingPet-V0.1.1-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/GamingPet-V0.1.1-macOS-x64.zip) |
+| **提纳里 · Tighnari** 🆕<br>`V0.1.1` | <img src="tighnari.gif" alt="Tighnari" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/TighnariPet-V0.1.1-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/TighnariPet-V0.1.1-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/TighnariPet-V0.1.1-macOS-x64.zip) |
+| **行秋 · Xingqiu** 🆕<br>`V0.1.2` | <img src="xingqiu.gif" alt="Xingqiu" width="180"> | • [Windows (.exe)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/XingqiuPet-V0.1.2-Windows.exe)<br>• [macOS Apple 芯片 (M1–M4)](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/XingqiuPet-V0.1.2-macOS-arm64.zip)<br>• [macOS Intel 芯片](https://github.com/qweboxing/boxing-desktop-pet/releases/download/preview-1/XingqiuPet-V0.1.2-macOS-x64.zip) |
 
 ## Windows 与 Codex · Windows and Codex
 
@@ -33,8 +38,8 @@ Click your character's **Windows (.exe)** link above to download and run directl
 解压到**本机非 iCloud 目录**后，将 `.app` 拖入「应用程序（Applications）」。由于目前未包含 Apple 付费公证，若通过浏览器下载后首次双击提示「无法打开」或「已损坏」，打开「终端（Terminal）」执行一次清除隔离标记即可（把应用名换成对应角色）：
 
 ```zsh
-xattr -cr "/Applications/Aether Pet.app"
-open "/Applications/Aether Pet.app"
+xattr -cr "/Applications/Xingqiu Pet.app"
+open "/Applications/Xingqiu Pet.app"
 ```
 
 Choose **macOS Apple Silicon** (`arm64.zip`) or **macOS Intel** (`x64.zip`), unzip to a local non-iCloud folder, and drag the `.app` to `/Applications`. The bundles are ad-hoc signed on macOS (not notarized); if macOS blocks the browser download, run `xattr -cr "/Applications/<Character> Pet.app"` once in Terminal and reopen.
